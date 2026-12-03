@@ -75,4 +75,3 @@ async def check(ctx):
 
 
 
-bot.run("MTUxNzI1Mzk3OTQ4NTI0NTQ3MQ.Gc8JUG.CcCsRwEKeLxYvEaNJ50XEJ1ACV_vjGKEt-MLqo")
